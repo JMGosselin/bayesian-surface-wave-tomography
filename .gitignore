@@ -1,0 +1,26 @@
+# Excludes local build/data products from the tomography package.
+# Reference: https://doi.org/10.26443/seismica.v5i2.3245
+*.o
+*.mod
+*.exe
+__pycache__/
+
+Tomo_Inversion_profile/Tomo_Inversion_profile/codes/trans_D_tomo_profile
+Tomo_Inversion_profile/Tomo_Inversion_profile/codes/grid_models
+Tomo_Inversion_profile/Tomo_Inversion_profile/codes/trans_D_tomo
+fort.*
+
+Tomo_Inversion_profile/Tomo_Inversion_profile/codes/results/*
+!Tomo_Inversion_profile/Tomo_Inversion_profile/codes/results/.gitkeep
+Tomo_Inversion_profile/Tomo_Inversion_profile/data/*
+!Tomo_Inversion_profile/Tomo_Inversion_profile/data/README.md
+!Tomo_Inversion_profile/Tomo_Inversion_profile/data/path_measurements/
+Tomo_Inversion_profile/Tomo_Inversion_profile/data/path_measurements/*
+!Tomo_Inversion_profile/Tomo_Inversion_profile/data/path_measurements/.gitkeep
+
+validation/*
+!validation/synthetic_checkerboard_recovery.png
+
+__MACOSX/
+.DS_Store
+*.zip
